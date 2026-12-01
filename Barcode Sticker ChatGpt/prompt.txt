@@ -1,0 +1,11 @@
+Read AGENTS.md and follow all instructions.
+
+Product Name: 300L Garden Compost Bin
+
+EAN Number: 5056795003356
+
+Use the original PDF template to generate the new barcode sticker. Set up the required Python libraries and reusable automation script.
+
+Only replace the product name and EAN-13 barcode. Keep everything else unchanged.
+
+Save the finished PDF automatically in the Output folder.
