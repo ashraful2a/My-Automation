@@ -116,25 +116,12 @@ Before completing each request, verify:
 
 Report any errors or verification failures.
 
-## 9. User Input Format
+## 9. Product-name-only workflow
 
-The user will normally provide only:
+Treat a product name alone as a sticker request, including from iPhone. Preserve exact spelling and case. Read the latest GTIN13 Excel workbook in this folder on main. In Main use column A for the EAN and C for Product description. Reuse an unambiguous exact product match for a reprint. For a new product select the first valid unique EAN with empty status and product fields. Never reuse a row with a description even if status is blank.
 
-Product Name: [Product Name]
-EAN Number: [13-digit EAN Number]
+Generate and verify the sticker first. Save the exact product name in column C of the selected row in the GitHub workbook. Preserve the EAN, status, other cells and workbook features. Check for concurrent edits, retry from the latest version if necessary, and verify the saved mapping on main. Do not claim success if saving fails.
 
-Automatically follow all instructions in this file.
+## 10. Final response
 
-Do not ask unnecessary questions if the supplied information is valid.
-
-## 10. Final Response
-
-After successful completion, provide:
-
-- Product name.
-- EAN number.
-- Barcode verification status.
-- Saved PDF filename.
-- Saved PDF file location.
-
-Keep the final response short and clear.
+On success return only a direct downloadable PDF link named after the product. Report any errors.
